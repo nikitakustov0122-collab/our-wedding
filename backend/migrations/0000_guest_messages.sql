@@ -1,0 +1,1 @@
+CREATE TABLE guest_messages (id TEXT PRIMARY KEY, category TEXT NOT NULL, payload TEXT NOT NULL, created TEXT NOT NULL, media_type TEXT, media_size INTEGER NOT NULL DEFAULT 0, exported INTEGER NOT NULL DEFAULT 0);
