@@ -1,2 +1,1 @@
-// Вставь HTTPS-адрес опубликованного Cloudflare Worker.
-window.WEDDING_API = '';
+window.WEDDING_API = 'https://nastya-nikita-june-28.neki22.chatgpt.site';
